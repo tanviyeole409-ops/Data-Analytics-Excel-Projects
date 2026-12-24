@@ -1,6 +1,7 @@
 # Executive Sales & Profitability Dashboard (Excel)
 
 ## Project Overview
+
 The Executive Sales & Profitability Dashboard is a data analytics project developed using Microsoft Excel to analyze and visualize business sales performance.
 
 The dashboard provides meaningful insights into revenue, profit, product performance, sales trends, and geographical performance, helping businesses make data-driven decisions.
@@ -10,6 +11,7 @@ The dashboard provides meaningful insights into revenue, profit, product perform
 ![Executive Sales & Profitability Dashboard](Sales_dashboard.png)
 
 ## Project Objectives
+
 - Analyze overall sales and profitability.
 - Track key business performance indicators (KPIs).
 - Understand monthly revenue and profit trends.
@@ -19,6 +21,7 @@ The dashboard provides meaningful insights into revenue, profit, product perform
 - Provide interactive data exploration using slicers.
 
 ## Tools & Technologies Used
+
 - Microsoft Excel
 - Pivot Tables
 - Pivot Charts
@@ -28,7 +31,6 @@ The dashboard provides meaningful insights into revenue, profit, product perform
 - Map Chart
 
 ## Key Performance Indicators (KPIs)
-The dashboard displays the following KPIs:
 
 - **Total Revenue:** ₹2,60,307.06
 - **Total Gross Profit:** ₹1,23,333.15
@@ -64,18 +66,22 @@ The dashboard includes interactive filters for:
 These filters allow users to explore the data based on different business requirements.
 
 ## Key Insights
-- The dashboard reports a total revenue of ₹2,60,307.06.
+
+- The dashboard reports total revenue of ₹2,60,307.06.
 - The gross profit margin is 47.38%.
 - The United Kingdom is the highest-revenue country among the countries displayed.
 - Monthly analysis helps identify changes in revenue and profit throughout the year.
 - Sales channel analysis helps compare the contribution of different channels.
 
 ## Project Structure
+
 - `Excel-sales-dashboard-Project1.xlsx` – Main Excel workbook containing the dataset, Pivot Tables, and interactive dashboard.
-- `Dashboard.png` – Dashboard preview image.
+- `Sales_dashboard.png` – Dashboard preview image.
 
 ## Learning Outcomes
+
 Through this project, I gained practical experience in:
+
 - Data organization and analysis using Excel.
 - Creating Pivot Tables and Pivot Charts.
 - Using slicers for interactive filtering.
@@ -84,6 +90,7 @@ Through this project, I gained practical experience in:
 - Presenting data through visualizations.
 
 ## Conclusion
+
 This project demonstrates how Microsoft Excel can be used to transform raw sales data into an interactive business dashboard. It helps summarize important business metrics, identify performance trends, and support data-driven decision-making.
 
 ---
